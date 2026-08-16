@@ -1,0 +1,199 @@
+{
+  "@context": "https://schema.org",
+  "@type": "DefinedTermSet",
+  "name": "《FDE 现场交付工作法》正式术语表",
+  "inLanguage": "zh-CN",
+  "about": {
+    "@type": "Book",
+    "name": "FDE 现场交付工作法",
+    "alternativeHeadline": "企业 AI 项目从问题判断到业务采用与客户自主",
+    "creditText": "飞云零狼 整理编写"
+  },
+  "hasDefinedTerm": [
+    {
+      "@type": "DefinedTerm",
+      "name": "人工智能滚动整合",
+      "alternateName": "AI-Rollup",
+      "description": "第 14 章中的趋势词；本书不为它设定统一含义，使用前需要说明具体指产品组合、交付组织、并购整合还是其他安排。",
+      "disambiguatingDescription": "不应被当作已经稳定的组织形态、商业结论或投资判断。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "演示",
+      "alternateName": "Demo",
+      "description": "用于展示某条路径、页面或输出能够被看见；可以说明方向可见，但不能独立证明业务成立。",
+      "disambiguatingDescription": "不等于 PoC、MVD、生产部署、采用或业务价值。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "前线部署工程师 / 现场交付角色",
+      "alternateName": "FDE",
+      "description": "既可以指岗位，也可以指一组靠近真实现场、承担工程与结果责任、推动采用和客户接手的能力或组织机制；本书用“授权点—行为证据—承接机制”检查其是否成立。",
+      "disambiguatingDescription": "不等于驻场实施、万能个人、售前岗位，也不要求一个人包办所有工作。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "前线部署主管 / 高层现场角色",
+      "alternateName": "FDX",
+      "description": "补充材料提出的称呼，用来提示复杂项目可能需要更高层的决策权和组织推动；正文不把它定义为正式岗位模型。",
+      "disambiguatingDescription": "不等于本书原创角色、统一职业标准或行业必然趋势。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "教学—工程—专家—执行角色方向",
+      "alternateName": "IE³",
+      "description": "相关 FDE 资料中的角色方向提示：Instructor、Engineer、Expert、Executive；本书只用于说明角色侧重，不把它并入三级火箭。",
+      "disambiguatingDescription": "不等于认证体系、统一能力模型或晋升等级。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "最小可行部署",
+      "alternateName": "MVD（Minimum Viable Deployment）",
+      "description": "在特定客户的真实或足够接近真实的用户、数据和环境中，对一项有限业务动作进行验证的最小部署边界；包含真实责任、失败处理、毕业、暂停和退出。",
+      "disambiguatingDescription": "不等于页面最少、服务器部署完成、MVP 或全面上线。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "最小可行产品",
+      "alternateName": "MVP（Minimum Viable Product）",
+      "description": "主要用于验证产品与一类市场或用户的关系；与 MVD 的验证对象不同。",
+      "disambiguatingDescription": "不等于某个客户已经完成部署或形成采用。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "本体 / 业务语义层",
+      "alternateName": "Ontology",
+      "description": "围绕当前 MVD 建立的最小业务语义层，用来明确业务对象、字段事实、关系、状态、规则、允许动作和责任归属。",
+      "disambiguatingDescription": "不等于必须先建设宏大知识图谱、数据中台或全企业统一模型。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "概念验证",
+      "alternateName": "PoC（Proof of Concept）",
+      "description": "在真实或接近真实条件下回答一个有限技术或路径问题，判断是否值得进入下一阶段。",
+      "disambiguatingDescription": "不等于随意做 Demo、产品已成立、业务结果已验证或可以无限试点。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "问题—解决方案—可行性初筛",
+      "alternateName": "PSF",
+      "description": "本书借用的初筛入口，按痛点、经济性、客户可行性把愿望压成可判断的问题；进入现场后必须用事实回写。",
+      "disambiguatingDescription": "不等于一次性通过的审批卡、行业标准或价值保证。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "派生能力单元与集合",
+      "alternateName": [
+        "Skill",
+        "Skills"
+      ],
+      "description": "单个 Skill 是在限定输入、权限和业务规则内被明确触发、调用必要工具、返回固定结果并处理失败的可复用能力单元；Skills 指多个 Skill 或这一类可被组织维护、复用和验收的部署能力集合。",
+      "disambiguatingDescription": "不等于只是 Prompt、所有项目脚本的集合，或天然拥有跨客户复用权。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "运行手册",
+      "alternateName": "Runbook",
+      "description": "说明当前系统如何日常运行、识别异常、转人工、暂停、恢复、受控变更和升级的可执行材料。",
+      "disambiguatingDescription": "不等于按钮说明，也不等于客户已经具备长期自主能力。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "采用",
+      "alternateName": "Adoption",
+      "description": "新流程被角色、制度、责任和资源共同承认，使用不再依赖原项目团队；需要有任务、责任和组织证据。",
+      "disambiguatingDescription": "不等于登录量、培训签到、一次演示或强制活动完成。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "部署资产",
+      "alternateName": "Deployment asset",
+      "description": "项目留下的、具有来源、适用边界、版本、责任人和使用方式的材料或能力，例如映射、评测、规则、代码、Runbook 和反馈。",
+      "disambiguatingDescription": "不等于文件被保存、代码被复制或模板被下载。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "初次接手",
+      "alternateName": "Initial handoff",
+      "description": "第 6 章的有限交接结论：客户能在当前约定范围内运行任务、识别已知异常、暂停系统并找到升级路径。",
+      "disambiguatingDescription": "不等于长期客户自主、全面推广或永久脱离供应商。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "复用",
+      "alternateName": "Reuse",
+      "description": "已有部署资产在新的真实场景中被实际使用，并重新验证其适用性、差异和失败边界。",
+      "disambiguatingDescription": "不等于复制配置、搬运代码或用旧项目结论替代新现场验证。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "激活",
+      "alternateName": "Activation",
+      "description": "用户在真实工作中完成与自己有关的第一个任务，并感到结果有帮助或至少可控的阶段。",
+      "disambiguatingDescription": "不等于上线、培训完成、登录一次或已经形成采用。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "客户自主",
+      "alternateName": "Customer autonomy",
+      "description": "客户长期具备运行、维护、修改、评测、换人、迁移、替换供应商和退出的能力；供应商仍可提供复杂专业服务。",
+      "disambiguatingDescription": "不等于客户完全不需要供应商，也不等于交付一叠文档。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "结果账本",
+      "alternateName": "Outcome ledger",
+      "description": "从项目开始记录原流程基线、投入、变化、证据、限制、替代解释和责任 / 决定，用于阶段验收与价值讨论。",
+      "disambiguatingDescription": "不等于事后挑选有利数字的总结，也不等于财务审计结论。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "π 型能力",
+      "alternateName": "Pi-shaped capability",
+      "description": "本书的工作结构提示：技术深度、业务深度、行业与跨场景广度在同一项目中相互连接，并回到可观察证据。",
+      "disambiguatingDescription": "不等于本书原创的统一能力模型、认证体系或气质评价。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "生产上线 / 上线",
+      "alternateName": "Production release",
+      "description": "系统在约定的生产环境和边界内可以运行；本书将其与激活、重复使用、采用和长期自主分开。",
+      "disambiguatingDescription": "不等于用户采用、业务价值成立或客户长期接手完成。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "受控试运行",
+      "alternateName": "Controlled trial",
+      "description": "在已批准的用户、数据、动作、时间、权限和退出边界内让系统进入真实任务；异常时能转人工、暂停或回滚。",
+      "disambiguatingDescription": "不等于全面推广、默认扩大自动化或业务结果已验证。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "三级火箭",
+      "alternateName": "Three-stage rocket",
+      "description": "相关资料中的成长叙述，本书将其改作责任半径检查：执行者、独立交付者、复杂项目架构者分别承接不同范围和不确定性。",
+      "disambiguatingDescription": "不等于统一晋升制度、认证等级或必须按固定时间升级的职业阶梯。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "现场—资产循环",
+      "alternateName": "Field-to-asset loop",
+      "description": "本书对来源“部署飞轮”的重构表达：现场事实与失败进入产品判断、平台能力、客户承接和生态协作，再回到新的现场验证。",
+      "disambiguatingDescription": "不等于来源原图的复制、自动增长飞轮或只追求平台规模。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "重复使用",
+      "alternateName": "Repeat use",
+      "description": "同一角色在相似真实任务中再次主动选择系统，不靠项目成员逐人催促，并记录接受、修改、转人工和旧流程回流。",
+      "disambiguatingDescription": "不等于登录数上升、活动打卡、一次使用或已经形成组织采用。"
+    },
+    {
+      "@type": "DefinedTerm",
+      "name": "AI FDE",
+      "alternateName": "AI FDE",
+      "description": "第 14 章对 Palantir 公开平台资料中一种交互式 AI 代理能力的窄引用；仅说明特定平台如何描述该能力。",
+      "disambiguatingDescription": "不等于人类 FDE 已被替代，也不等于所有平台都有相同组织形态。"
+    }
+  ]
+}

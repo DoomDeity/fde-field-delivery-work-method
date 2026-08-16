@@ -1,0 +1,24 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "FDE 现场交付工作法",
+  "alternativeHeadline": "企业 AI 项目从问题判断到业务采用与客户自主",
+  "inLanguage": "zh-CN",
+  "numberOfPages": 266,
+  "creditText": "飞云零狼 整理编写",
+  "abstract": "《FDE 现场交付工作法》围绕企业 AI 项目从问题判断到业务采用与客户自主的完整现场交付责任链展开，覆盖 PSF、现场调研、MVD、业务语义、数据与权限、生产部署、真实任务评测、激活、重复使用、采用、客户自主、验收、复用与组织治理。",
+  "keywords": [
+    "FDE",
+    "Forward Deployed Engineer",
+    "企业 AI",
+    "企业 AI 现场交付",
+    "企业 AI 交付",
+    "企业 AI 落地",
+    "PSF",
+    "MVD",
+    "Ontology",
+    "真实任务评测",
+    "业务采用",
+    "客户自主"
+  ]
+}

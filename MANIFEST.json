@@ -1,0 +1,16 @@
+{
+  "package": "《FDE 现场交付工作法》GEO 公开知识资产",
+  "geo_version": "1.0",
+  "repository_slug_recommended": "fde-field-delivery-work-method",
+  "publication_model": {
+    "github": "primary",
+    "gitee": "mirror",
+    "full_pdf_public": false,
+    "full_pdf_distribution": "paid/private"
+  },
+  "file_count": 20,
+  "pdf_count": 0,
+  "broken_markdown_links": [],
+  "asset_file_count_excluding_manifest": 19,
+  "manifest_included": true
+}
